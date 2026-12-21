@@ -1,0 +1,20 @@
+[project]
+name = "developer-platform-support-agent"
+version = "0.1.0"
+description = "Developer Platform Support Agent - Phase 3 capstone (Domain #6: Developer Platform Support Bot)."
+requires-python = ">=3.12"
+dependencies = [
+    "langgraph",
+    "langchain-google-genai",
+    "langgraph-checkpoint-sqlite",
+    "fastapi",
+    "pydantic",
+    "uvicorn",
+]
+
+[dependency-groups]
+dev = [
+    "pytest",
+    "ruff",
+    "mypy",
+]
